@@ -62,7 +62,7 @@ function App() {
     <div className="min-h-screen bg-gray-100 p-6">
       <div className="max-w-3xl mx-auto bg-white p-6 rounded shadow">
         <h1 className="text-2xl font-bold mb-4 text-center">
-          User CRUD 
+          USER CRUD 
         </h1>
 
         <UserForm
